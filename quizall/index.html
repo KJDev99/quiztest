@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Рассчитайте стоимость столешницы HPL Compact 12мм</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-wrapper">
+      <div class="quiz-container">
+        <div class="quiz">
+          <!-- Step 1: Форма столешницы -->
+          <div class="quiz-step" id="step1" style="display: flex">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Выберите желаемую форму столешницы</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <div class="answer-images">
+                    <div class="answer-images__group">
+                      <label class="answer-container">
+                        <input type="radio" name="shape" value="straight" />
+                        <span class="check"></span>
+                        <div class="answer-image">
+                          <div class="answer-image__img-container">
+                            <img
+                              src="https://cdn.media.marquiz.ru/v1/image/upload/tp3eDwS593RtG7p6FFZW7U.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=1"
+                              alt="Прямая"
+                            />
+                          </div>
+                          <div class="answer-image__text">
+                            <div class="answer-image__title">Прямая</div>
+                          </div>
+                        </div>
+                      </label>
+
+                      <label class="answer-container">
+                        <input type="radio" name="shape" value="l-shape" />
+                        <span class="check"></span>
+                        <div class="answer-image">
+                          <div class="answer-image__img-container">
+                            <img
+                              src="https://cdn.media.marquiz.ru/v1/image/upload/xnDfzM4SckcLxgKzwUULJ4.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=1"
+                              alt="Г-образная"
+                            />
+                          </div>
+                          <div class="answer-image__text">
+                            <div class="answer-image__title">Г-образная</div>
+                          </div>
+                        </div>
+                      </label>
+
+                      <label class="answer-container">
+                        <input type="radio" name="shape" value="u-shape" />
+                        <span class="check"></span>
+                        <div class="answer-image">
+                          <div class="answer-image__img-container">
+                            <img
+                              src="https://cdn.media.marquiz.ru/v1/image/upload/jpPztfCCfSmjXkq7paeA9A.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=1"
+                              alt="П-образная"
+                            />
+                          </div>
+                          <div class="answer-image__text">
+                            <div class="answer-image__title">П-образная</div>
+                          </div>
+                        </div>
+                      </label>
+
+                      <label class="answer-container">
+                        <input type="radio" name="shape" value="parallel" />
+                        <span class="check"></span>
+                        <div class="answer-image">
+                          <div class="answer-image__img-container">
+                            <img
+                              src="https://cdn.media.marquiz.ru/v1/image/upload/vbUhW7n8gDkTExLVcg9crN.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=1"
+                              alt="Параллельная"
+                            />
+                          </div>
+                          <div class="answer-image__text">
+                            <div class="answer-image__title">Параллельная</div>
+                          </div>
+                        </div>
+                      </label>
+
+                      <label class="answer-container">
+                        <input
+                          type="radio"
+                          name="shape"
+                          value="no-processing"
+                        />
+                        <span class="check"></span>
+                        <div class="answer-image">
+                          <div class="answer-image__text">
+                            <div class="answer-image__title">
+                              Возьму компакт плиту без обработки
+                            </div>
+                          </div>
+                        </div>
+                      </label>
+
+                      <label class="answer-container">
+                        <input type="radio" name="shape" value="other" />
+                        <span class="check"></span>
+                        <div class="answer-image">
+                          <div class="answer-image__text">
+                            <div class="answer-image__title">
+                              Хочу заказать другое изделие из компакт-ламината
+                            </div>
+                          </div>
+                        </div>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">6%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 6%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev" disabled>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <div class="bonuses">
+                <div class="bonus bonus-locked">
+                  <div class="bonus__wrapper">
+                    <span class="bonus__text"
+                      >КАТАЛОГ СТОЛЕШНИЦ с примерами</span
+                    >
+                  </div>
+                  <div class="bonus__lock-icon">
+                    <svg viewBox="0 0 6 6">
+                      <path
+                        d="M2.99997 4.53334C3.14142 4.53334 3.27708 4.47715 3.37709 4.37713C3.47711 4.27711 3.5333 4.14145 3.5333 4C3.5333 3.704 3.2933 3.46667 2.99997 3.46667C2.85852 3.46667 2.72287 3.52286 2.62285 3.62288C2.52283 3.7229 2.46664 3.85855 2.46664 4C2.46664 4.14145 2.52283 4.27711 2.62285 4.37713C2.72287 4.47715 2.85852 4.53334 2.99997 4.53334ZM4.59997 2.13334C4.74142 2.13334 4.87708 2.18953 4.97709 2.28955C5.07711 2.38957 5.1333 2.52522 5.1333 2.66667V5.33334C5.1333 5.47479 5.07711 5.61044 4.97709 5.71046C4.87708 5.81048 4.74142 5.86667 4.59997 5.86667H1.39997C1.25852 5.86667 1.12287 5.81048 1.02285 5.71046C0.922828 5.61044 0.866638 5.47479 0.866638 5.33334V2.66667C0.866638 2.37067 1.10664 2.13334 1.39997 2.13334H1.66664V1.6C1.66664 1.24638 1.80711 0.907243 2.05716 0.657194C2.30721 0.407146 2.64635 0.26667 2.99997 0.26667C3.17507 0.26667 3.34845 0.301158 3.51022 0.368164C3.67198 0.43517 3.81897 0.533383 3.94278 0.657194C4.06659 0.781006 4.1648 0.927991 4.23181 1.08976C4.29882 1.25153 4.3333 1.42491 4.3333 1.6V2.13334H4.59997ZM2.99997 0.800004C2.7878 0.800004 2.58431 0.884289 2.43429 1.03432C2.28426 1.18435 2.19997 1.38783 2.19997 1.6V2.13334H3.79997V1.6C3.79997 1.38783 3.71569 1.18435 3.56566 1.03432C3.41563 0.884289 3.21214 0.800004 2.99997 0.800004Z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+                <div class="bonus bonus-locked">
+                  <div class="bonus__wrapper">
+                    <span class="bonus__text">САНТЕХНИКА OMOIKIRI</span>
+                  </div>
+                  <div class="bonus__lock-icon">
+                    <svg viewBox="0 0 6 6">
+                      <path
+                        d="M2.99997 4.53334C3.14142 4.53334 3.27708 4.47715 3.37709 4.37713C3.47711 4.27711 3.5333 4.14145 3.5333 4C3.5333 3.704 3.2933 3.46667 2.99997 3.46667C2.85852 3.46667 2.72287 3.52286 2.62285 3.62288C2.52283 3.7229 2.46664 3.85855 2.46664 4C2.46664 4.14145 2.52283 4.27711 2.62285 4.37713C2.72287 4.47715 2.85852 4.53334 2.99997 4.53334ZM4.59997 2.13334C4.74142 2.13334 4.87708 2.18953 4.97709 2.28955C5.07711 2.38957 5.1333 2.52522 5.1333 2.66667V5.33334C5.1333 5.47479 5.07711 5.61044 4.97709 5.71046C4.87708 5.81048 4.74142 5.86667 4.59997 5.86667H1.39997C1.25852 5.86667 1.12287 5.81048 1.02285 5.71046C0.922828 5.61044 0.866638 5.47479 0.866638 5.33334V2.66667C0.866638 2.37067 1.10664 2.13334 1.39997 2.13334H1.66664V1.6C1.66664 1.24638 1.80711 0.907243 2.05716 0.657194C2.30721 0.407146 2.64635 0.26667 2.99997 0.26667C3.17507 0.26667 3.34845 0.301158 3.51022 0.368164C3.67198 0.43517 3.81897 0.533383 3.94278 0.657194C4.06659 0.781006 4.1648 0.927991 4.23181 1.08976C4.29882 1.25153 4.3333 1.42491 4.3333 1.6V2.13334H4.59997ZM2.99997 0.800004C2.7878 0.800004 2.58431 0.884289 2.43429 1.03432C2.28426 1.18435 2.19997 1.38783 2.19997 1.6V2.13334H3.79997V1.6C3.79997 1.38783 3.71569 1.18435 3.56566 1.03432C3.41563 0.884289 3.21214 0.800004 2.99997 0.800004Z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+
+              <div class="assistant">
+                <div class="assistant__avatar">
+                  <img
+                    src="https://cdn.media.marquiz.ru/v1/image/upload/x3wWSUqcn9J2fQuUzwReRQ.jpeg?format=webp&func=face&fit=cover&width=70&height=70&dpr=1"
+                    alt="Николай"
+                  />
+                </div>
+                <div class="assistant__info">
+                  <div class="assistant__name">Николай</div>
+                  <div class="assistant__title">Ведущий специалист</div>
+                </div>
+                <div class="assistant__text">
+                  <p>
+                    <strong>ЭКОЛОГИЧЕСКИ ЧИСТЫЕ Столешницы HPL Compact</strong>,
+                    состоящие из прессованной крафт бумаги,
+                    <strong>отличаются высокой прочностью</strong>, простотой
+                    очистки и <strong>долговечностью</strong> 😄
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2-15: O'zingiz qo'shasiz -->
+          <!-- Step 2: O'zingizning kontentingiz -->
+          <div class="quiz-step" id="step2" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni2</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step3" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni3</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step4" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni4</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step5" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni5</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step6" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni6</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step7" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni7</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step8" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni8</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step9" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni9</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step10" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni10</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step11" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni11</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step12" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni12</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step13" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni13</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step14" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni14</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+          <div class="quiz-step" id="step15" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Bu yerda savol matni15</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <!-- Bu yerda o'zingizning savolingiz -->
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">12%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 12%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button class="button button-next" id="btn-next">
+                    <span>Далее</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <!-- Sidebar kontenti -->
+            </div>
+          </div>
+
+          <!-- Step 16: Oddiy input -->
+          <div class="quiz-step" id="step16" style="display: none">
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <div class="quiz__questions-header">
+                  <div class="title quiz__question-title">
+                    <span>Введите ваши контактные данные</span>
+                  </div>
+                </div>
+
+                <div class="question-wrapper">
+                  <div class="simple-input-group">
+                    <label class="input-label">
+                      <span>Ваше имя</span>
+                      <input
+                        type="text"
+                        class="simple-input"
+                        id="userName"
+                        placeholder="Введите имя"
+                      />
+                    </label>
+
+                    <label class="input-label">
+                      <span>Телефон</span>
+                      <input
+                        type="tel"
+                        class="simple-input"
+                        id="userPhone"
+                        placeholder="+998 90 123 45 67"
+                      />
+                    </label>
+
+                    <label class="input-label">
+                      <span>Email (необязательно)</span>
+                      <input
+                        type="email"
+                        class="simple-input"
+                        id="userEmail"
+                        placeholder="example@mail.com"
+                      />
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="quiz__navbar">
+                <div class="progress-bar">
+                  <div class="progress-bar-linear__label">
+                    Готово: <span id="progress-text">100%</span>
+                  </div>
+                  <div class="progress-bar-linear__field">
+                    <span id="progress-fill" style="width: 100%"></span>
+                  </div>
+                </div>
+                <div class="quiz-navbar__buttons">
+                  <button class="button button-prev" id="btn-prev">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M20,11V13H8L13.5,18.5L12.08,19.92L4.16,12L12.08,4.08L13.5,5.5L8,11H20Z"
+                      />
+                    </svg>
+                  </button>
+                  <button
+                    class="button button-next button-submit"
+                    id="btn-next"
+                  >
+                    <span>Получить расчет</span>
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="quiz__sidebar">
+              <div class="bonuses">
+                <div class="bonus bonus-unlocked">
+                  <div class="bonus__wrapper">
+                    <span class="bonus__text"
+                      >🎉 КАТАЛОГ СТОЛЕШНИЦ с примерами</span
+                    >
+                  </div>
+                </div>
+                <div class="bonus bonus-unlocked">
+                  <div class="bonus__wrapper">
+                    <span class="bonus__text">🎉 САНТЕХНИКА OMOIKIRI</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="assistant">
+                <div class="assistant__avatar">
+                  <img
+                    src="https://cdn.media.marquiz.ru/v1/image/upload/x3wWSUqcn9J2fQuUzwReRQ.jpeg?format=webp&func=face&fit=cover&width=70&height=70&dpr=1"
+                    alt="Николай"
+                  />
+                </div>
+                <div class="assistant__info">
+                  <div class="assistant__name">Николай</div>
+                  <div class="assistant__title">Ведущий специалист</div>
+                </div>
+                <div class="assistant__text">
+                  <p>
+                    Отлично! Мы почти закончили. Оставьте свои контакты и
+                    получите точный расчет стоимости вашей столешницы HPL
+                    Compact! 🎯
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

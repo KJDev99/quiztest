@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz - Расчет стоимости</title>
+    <link
+      href="//quiz.marquiz.ru/css/chunk-vendors.938a31b5.css"
+      rel="stylesheet"
+    />
+    <link href="//quiz.marquiz.ru/css/app.ee628cf3.css" rel="stylesheet" />
+
+    <title>
+      Рассчитайте стоимость столешницы HPL Compact 12мм на кухню Вашей мечты
+    </title>
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//quiz.marquiz.ru/css/quiz.ba454b56.css"
+    />
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//quiz.marquiz.ru/css/swiper.a472d2a8.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Quiz Popup Button -->
+    <div class="quiz-popup" id="quizPopup" onclick="openQuiz()">
+      <!-- ✅ CLICK EVENT QO'SHILDI -->
+      <div class="quiz-popup-content">
+        <div class="quiz-popup-title">Получить расчет</div>
+        <div class="quiz-popup-text">«Быстрый расчет стоимости столешницы»</div>
+      </div>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div class="quiz-modal" id="quizModal">
+      <div class="quiz-container">
+        <button class="close-btn" onclick="closeQuiz()">×</button>
+
+        <div class="quiz-header">
+          <div class="quiz-title" id="stepTitle">Шаг 1</div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+          <div class="progress-bar">
+            <div class="progress" id="progressBar" style="width: 0%"></div>
+          </div>
+          <div class="progress-text">
+            Готово: <span id="progressText">0%</span>
+          </div>
+        </div>
+
+        <!-- Question Content -->
+        <div id="questionContent">
+          <!-- Questions will be loaded here dynamically -->
+        </div>
+
+        <!-- Navigation -->
+        <div class="quiz-navigation">
+          <button
+            class="nav-btn prev-btn"
+            onclick="prevQuestion()"
+            id="prevBtn"
+            disabled
+          >
+            Назад
+          </button>
+          <button
+            class="nav-btn next-btn"
+            onclick="nextQuestion()"
+            id="nextBtn"
+            disabled
+          >
+            Далее
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Quiz Data - BU YERNI O'ZGARTIRASIZ
+      const quizData = {
+        steps: [
+          {
+            id: 1,
+            title: "Выберите форму столешницы",
+            type: "select",
+            answers: [
+              { id: 1, text: "Прямая" },
+              { id: 2, text: "Г-образная" },
+              { id: 3, text: "П-образная" },
+              { id: 4, text: "Параллельная" },
+            ],
+          },
+          {
+            id: 2,
+            title: "Выберите материал",
+            type: "select",
+            answers: [
+              { id: 1, text: "HPL Compact" },
+              { id: 2, text: "ДСП" },
+              { id: 3, text: "МДФ" },
+              { id: 4, text: "Натуральный камень" },
+            ],
+          },
+          {
+            id: 3,
+            title: "Укажите длину (см)",
+            type: "input",
+            placeholder: "Введите длину в сантиметрах",
+          },
+          {
+            id: 4,
+            title: "Укажите ширину (см)",
+            type: "input",
+            placeholder: "Введите ширину в сантиметрах",
+          },
+          // YANGI STEP QO'SHISH UCHUN BU YERGA QO'SHING
+        ],
+        currentStep: 0,
+        answers: {},
+      };
+
+      // ✅ BOSHLANG'ICH HOLAT - QUIZ YASHIRIN
+      document.addEventListener("DOMContentLoaded", function () {
+        document.getElementById("quizModal").style.display = "none";
+      });
+
+      // Show popup after 3 seconds
+      setTimeout(() => {
+        document.getElementById("quizPopup").style.display = "block";
+      }, 3000);
+
+      // ✅ OPEN QUIZ FUNCTION - BU YANGI QO'SHILDI
+      function openQuiz() {
+        console.log("Quiz ochildi!"); // Debug uchun
+        document.getElementById("quizModal").style.display = "flex";
+        document.getElementById("quizPopup").style.display = "none";
+
+        // Quizni reset qilish
+        quizData.currentStep = 0;
+        quizData.answers = {};
+
+        loadQuestion();
+      }
+
+      // Close quiz
+      function closeQuiz() {
+        document.getElementById("quizModal").style.display = "none";
+      }
+
+      // Load current question
+      function loadQuestion() {
+        const step = quizData.steps[quizData.currentStep];
+        const questionContent = document.getElementById("questionContent");
+        const stepTitle = document.getElementById("stepTitle");
+
+        stepTitle.textContent = step.title;
+
+        if (step.type === "select") {
+          questionContent.innerHTML = `
+                     <div class="quiz__questions">
+                    <!---->
+                    <div class="quiz__questions-header">
+                      <!---->
+                      <div
+                        class="title quiz__question-title quiz__question-title_empty"
+                      >
+                        <span class="">Выберите желаемую форму столешницы</span>
+                      </div>
+                    </div>
+                    <!---->
+                    <div
+                      class="question-wrapper_images question-wrapper quiz__question"
+                      id="414n60DG1O"
+                    >
+                      <!---->
+                      <div class="question question-wrapper__question">
+                        <!---->
+                        <div class="answer-images" contained="false">
+                          <div
+                            class="answer-images__group_layout-scroll answer-images__group"
+                          >
+                            <div
+                              class="answer-images__answer-container_horizontal answer-images__answer-container"
+                              data-element-index="0"
+                              style=""
+                            >
+                              <label class="b-radio radio"
+                                ><input type="radio" value="6Xqb8mYHxj" /><span
+                                  class="check"
+                                ></span
+                                ><span class="control-label"
+                                  ><div
+                                    class="answer-image_type_horizontal answer-image"
+                                  >
+                                    <div
+                                      class="answer-image__img-container_with-img answer-image__img-container"
+                                    >
+                                      <img
+                                        src="https://cdn.media.marquiz.ru/v1/image/upload/tp3eDwS593RtG7p6FFZW7U.png?format=webp&amp;func=auto&amp;fit=cover&amp;width=480&amp;height=303&amp;dpr=2"
+                                        class="answer-image__img"
+                                        alt="Answer image"
+                                      /><!---->
+                                    </div>
+                                    <div class="answer-image__text">
+                                      <div class="answer-image__title">
+                                        Прямая
+                                      </div>
+                                      <!---->
+                                    </div>
+                                  </div></span
+                                ></label
+                              >
+                            </div>
+                            <div
+                              class="answer-images__answer-container_horizontal answer-images__answer-container"
+                              data-element-index="1"
+                              style=""
+                            >
+                              <label class="b-radio radio"
+                                ><input type="radio" value="4vDS3C7v46" /><span
+                                  class="check"
+                                ></span
+                                ><span class="control-label"
+                                  ><div
+                                    class="answer-image_type_horizontal answer-image"
+                                  >
+                                    <div
+                                      class="answer-image__img-container_with-img answer-image__img-container"
+                                    >
+                                      <img
+                                        src="https://cdn.media.marquiz.ru/v1/image/upload/xnDfzM4SckcLxgKzwUULJ4.png?format=webp&amp;func=auto&amp;fit=cover&amp;width=480&amp;height=303&amp;dpr=2"
+                                        class="answer-image__img"
+                                        alt="Answer image"
+                                      /><!---->
+                                    </div>
+                                    <div class="answer-image__text">
+                                      <div class="answer-image__title">
+                                        Г-образная
+                                      </div>
+                                      <!---->
+                                    </div>
+                                  </div></span
+                                ></label
+                              >
+                            </div>
+                            <div
+                              class="answer-images__answer-container_horizontal answer-images__answer-container"
+                              data-element-index="2"
+                              style=""
+                            >
+                              <label class="b-radio radio"
+                                ><input type="radio" value="QvQu4EX10c" /><span
+                                  class="check"
+                                ></span
+                                ><span class="control-label"
+                                  ><div
+                                    class="answer-image_type_horizontal answer-image"
+                                  >
+                                    <div
+                                      class="answer-image__img-container_with-img answer-image__img-container"
+                                    >
+                                      <img
+                                        src="https://cdn.media.marquiz.ru/v1/image/upload/jpPztfCCfSmjXkq7paeA9A.png?format=webp&amp;func=auto&amp;fit=cover&amp;width=480&amp;height=303&amp;dpr=2"
+                                        class="answer-image__img"
+                                        alt="Answer image"
+                                      /><!---->
+                                    </div>
+                                    <div class="answer-image__text">
+                                      <div class="answer-image__title">
+                                        П-образная
+                                      </div>
+                                      <!---->
+                                    </div>
+                                  </div></span
+                                ></label
+                              >
+                            </div>
+                            <div
+                              class="answer-images__answer-container_horizontal answer-images__answer-container"
+                              data-element-index="3"
+                              style=""
+                            >
+                              <label class="b-radio radio"
+                                ><input type="radio" value="5411FUU588" /><span
+                                  class="check"
+                                ></span
+                                ><span class="control-label"
+                                  ><div
+                                    class="answer-image_type_horizontal answer-image"
+                                  >
+                                    <div
+                                      class="answer-image__img-container_with-img answer-image__img-container"
+                                    >
+                                      <img
+                                        src="https://cdn.media.marquiz.ru/v1/image/upload/vbUhW7n8gDkTExLVcg9crN.png?format=webp&amp;func=auto&amp;fit=cover&amp;width=480&amp;height=303&amp;dpr=2"
+                                        class="answer-image__img"
+                                        alt="Answer image"
+                                      /><!---->
+                                    </div>
+                                    <div class="answer-image__text">
+                                      <div class="answer-image__title">
+                                        Параллельная
+                                      </div>
+                                      <!---->
+                                    </div>
+                                  </div></span
+                                ></label
+                              >
+                            </div>
+                            <div
+                              class="answer-images__answer-container_horizontal answer-images__answer-container"
+                              data-element-index="4"
+                              style=""
+                            >
+                              <label class="b-radio radio"
+                                ><input type="radio" value="xu8xJXkcgO" /><span
+                                  class="check"
+                                ></span
+                                ><span class="control-label"
+                                  ><div
+                                    class="answer-image_type_horizontal answer-image"
+                                  >
+                                    <div class="answer-image__img-container">
+                                      <!----><!---->
+                                    </div>
+                                    <div class="answer-image__text">
+                                      <div class="answer-image__title">
+                                        Возьму компакт плиту без обработки
+                                      </div>
+                                      <!---->
+                                    </div>
+                                  </div></span
+                                ></label
+                              >
+                            </div>
+                            <div
+                              class="answer-images__answer-container_horizontal answer-images__answer-container"
+                              data-element-index="5"
+                              style=""
+                            >
+                              <label class="b-radio radio"
+                                ><input type="radio" value="pqeL534Y8A" /><span
+                                  class="check"
+                                ></span
+                                ><span class="control-label"
+                                  ><div
+                                    class="answer-image_type_horizontal answer-image"
+                                  >
+                                    <div class="answer-image__img-container">
+                                      <!----><!---->
+                                    </div>
+                                    <div class="answer-image__text">
+                                      <div class="answer-image__title">
+                                        Хочу заказать другое изделие из
+                                        компакт-ламината
+                                      </div>
+                                      <!---->
+                                    </div>
+                                  </div></span
+                                ></label
+                              >
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                `;
+        } else if (step.type === "input") {
+          questionContent.innerHTML = `
+                    <div class="question">
+                        <div class="question-title">${step.title}</div>
+                        <input type="text" 
+                               class="answer-input" 
+                               placeholder="${step.placeholder}"
+                               value="${quizData.answers[step.id] || ""}"
+                               oninput="inputAnswer(${step.id}, this.value)"
+                               style="width: 100%; padding: 15px; border: 2px solid #e0e0e0; border-radius: 8px; font-size: 16px;">
+                    </div>
+                `;
+        }
+
+        updateProgress();
+        updateNavigation();
+      }
+
+      // Select answer for select type
+      function selectAnswer(stepId, answerId) {
+        quizData.answers[stepId] = answerId;
+
+        // Update UI
+        document.querySelectorAll(".answer").forEach((el) => {
+          el.classList.remove("selected");
+        });
+        event.target.classList.add("selected");
+
+        updateNavigation();
+      }
+
+      // Input answer for input type
+      function inputAnswer(stepId, value) {
+        quizData.answers[stepId] = value;
+        updateNavigation();
+      }
+
+      // Update progress bar
+      function updateProgress() {
+        const progress =
+          ((quizData.currentStep + 1) / quizData.steps.length) * 100;
+        document.getElementById("progressBar").style.width = `${progress}%`;
+        document.getElementById("progressText").textContent = `${Math.round(
+          progress
+        )}%`;
+      }
+
+      // Update navigation buttons
+      function updateNavigation() {
+        const step = quizData.steps[quizData.currentStep];
+        const hasAnswer = quizData.answers[step.id];
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        prevBtn.disabled = quizData.currentStep === 0;
+        nextBtn.disabled = !hasAnswer;
+
+        // Change button text for last step
+        if (quizData.currentStep === quizData.steps.length - 1) {
+          nextBtn.textContent = "Завершить";
+        } else {
+          nextBtn.textContent = "Далее";
+        }
+      }
+
+      // Next question
+      function nextQuestion() {
+        if (quizData.currentStep < quizData.steps.length - 1) {
+          quizData.currentStep++;
+          loadQuestion();
+        } else {
+          // Quiz completed - show results
+          alert("Расчет завершен! Ответы: " + JSON.stringify(quizData.answers));
+          closeQuiz();
+
+          // Reset for next time
+          setTimeout(() => {
+            document.getElementById("quizPopup").style.display = "block";
+          }, 1000);
+        }
+      }
+
+      // Previous question
+      function prevQuestion() {
+        if (quizData.currentStep > 0) {
+          quizData.currentStep--;
+          loadQuestion();
+        }
+      }
+
+      // Keyboard support
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") {
+          const nextBtn = document.getElementById("nextBtn");
+          if (!nextBtn.disabled) {
+            nextQuestion();
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

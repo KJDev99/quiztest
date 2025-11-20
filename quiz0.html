@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz - Расчет стоимости столешницы</title>
+    <link
+      href="//quiz.marquiz.ru/css/chunk-vendors.938a31b5.css"
+      rel="stylesheet"
+    />
+    <link href="//quiz.marquiz.ru/css/app.ee628cf3.css" rel="stylesheet" />
+
+    <title>
+      Рассчитайте стоимость столешницы HPL Compact 12мм на кухню Вашей мечты
+    </title>
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//quiz.marquiz.ru/css/quiz.ba454b56.css"
+    />
+
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="//quiz.marquiz.ru/css/swiper.a472d2a8.css"
+    />
+    <style type="text/css">
+      .vue-slider-dot {
+        position: absolute;
+        -webkit-transition: all 0s;
+        transition: all 0s;
+        z-index: 5;
+      }
+      .vue-slider-dot:focus {
+        outline: none;
+      }
+      .vue-slider-dot-tooltip {
+        position: absolute;
+        visibility: hidden;
+      }
+      .vue-slider-dot-hover:hover .vue-slider-dot-tooltip,
+      .vue-slider-dot-tooltip-show {
+        visibility: visible;
+      }
+      .vue-slider-dot-tooltip-top {
+        top: -10px;
+        left: 50%;
+        -webkit-transform: translate(-50%, -100%);
+        transform: translate(-50%, -100%);
+      }
+      .vue-slider-dot-tooltip-bottom {
+        bottom: -10px;
+        left: 50%;
+        -webkit-transform: translate(-50%, 100%);
+        transform: translate(-50%, 100%);
+      }
+      .vue-slider-dot-tooltip-left {
+        left: -10px;
+        top: 50%;
+        -webkit-transform: translate(-100%, -50%);
+        transform: translate(-100%, -50%);
+      }
+      .vue-slider-dot-tooltip-right {
+        right: -10px;
+        top: 50%;
+        -webkit-transform: translate(100%, -50%);
+        transform: translate(100%, -50%);
+      }
+    </style>
+    <style type="text/css">
+      .vue-slider-marks {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      .vue-slider-mark {
+        position: absolute;
+        z-index: 1;
+      }
+      .vue-slider-ltr .vue-slider-mark,
+      .vue-slider-rtl .vue-slider-mark {
+        width: 0;
+        height: 100%;
+        top: 50%;
+      }
+      .vue-slider-ltr .vue-slider-mark-step,
+      .vue-slider-rtl .vue-slider-mark-step {
+        top: 0;
+      }
+      .vue-slider-ltr .vue-slider-mark-label,
+      .vue-slider-rtl .vue-slider-mark-label {
+        top: 100%;
+        margin-top: 10px;
+      }
+      .vue-slider-ltr .vue-slider-mark {
+        -webkit-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%);
+      }
+      .vue-slider-ltr .vue-slider-mark-step {
+        left: 0;
+      }
+      .vue-slider-ltr .vue-slider-mark-label {
+        left: 50%;
+        -webkit-transform: translateX(-50%);
+        transform: translateX(-50%);
+      }
+      .vue-slider-rtl .vue-slider-mark {
+        -webkit-transform: translate(50%, -50%);
+        transform: translate(50%, -50%);
+      }
+      .vue-slider-rtl .vue-slider-mark-step {
+        right: 0;
+      }
+      .vue-slider-rtl .vue-slider-mark-label {
+        right: 50%;
+        -webkit-transform: translateX(50%);
+        transform: translateX(50%);
+      }
+      .vue-slider-btt .vue-slider-mark,
+      .vue-slider-ttb .vue-slider-mark {
+        width: 100%;
+        height: 0;
+        left: 50%;
+      }
+      .vue-slider-btt .vue-slider-mark-step,
+      .vue-slider-ttb .vue-slider-mark-step {
+        left: 0;
+      }
+      .vue-slider-btt .vue-slider-mark-label,
+      .vue-slider-ttb .vue-slider-mark-label {
+        left: 100%;
+        margin-left: 10px;
+      }
+      .vue-slider-btt .vue-slider-mark {
+        -webkit-transform: translate(-50%, 50%);
+        transform: translate(-50%, 50%);
+      }
+      .vue-slider-btt .vue-slider-mark-step {
+        top: 0;
+      }
+      .vue-slider-btt .vue-slider-mark-label {
+        top: 50%;
+        -webkit-transform: translateY(-50%);
+        transform: translateY(-50%);
+      }
+      .vue-slider-ttb .vue-slider-mark {
+        -webkit-transform: translate(-50%, -50%);
+        transform: translate(-50%, -50%);
+      }
+      .vue-slider-ttb .vue-slider-mark-step {
+        bottom: 0;
+      }
+      .vue-slider-ttb .vue-slider-mark-label {
+        bottom: 50%;
+        -webkit-transform: translateY(50%);
+        transform: translateY(50%);
+      }
+      .vue-slider-mark-label,
+      .vue-slider-mark-step {
+        position: absolute;
+      }
+    </style>
+    <style type="text/css">
+      .vue-slider {
+        position: relative;
+        -webkit-box-sizing: content-box;
+        box-sizing: content-box;
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+        display: block;
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+      }
+      .vue-slider-rail {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        -webkit-transition-property: width, height, left, right, top, bottom;
+        transition-property: width, height, left, right, top, bottom;
+      }
+      .vue-slider-process {
+        position: absolute;
+        z-index: 1;
+      }
+    </style>
+    <link rel="stylesheet" href="fnial.css" />
+  </head>
+  <body>
+    <!-- Marquiz Popup -->
+    <div
+      class="marquiz-pops marquiz-pops_blicked marquiz-pops_rounded marquiz-pops_shadow marquiz-pops_position_top-left"
+      style="
+        --marquiz-pop-text-color: #000000;
+        --marquiz-pop-background-color: #ddad30;
+        --marquiz-pop-svg-color: #000000;
+        --marquiz-pop-close-color: #ffffff;
+        display: none;
+      "
+    >
+      <a
+        class="marquiz-pops__body"
+        href="javascript:void(0)"
+        onclick="openQuiz()"
+      >
+        <span class="marquiz-pops__icon">
+          <!-- SVG will be placed here -->
+          <div
+            style="
+              width: 18px;
+              height: 18px;
+              background: #000;
+              border-radius: 2px;
+            "
+          ></div>
+        </span>
+        <span class="marquiz-pops__content">
+          <span class="marquiz-pops__content-title">Получить расчет</span>
+          <span class="marquiz-pops__content-text"
+            >«Быстрый расчет стоимости столешницы»</span
+          >
+        </span>
+      </a>
+      <span class="marquiz-pops__close-wrapper" onclick="closePopup()">
+        <span class="marquiz-pops__close">
+          <!-- Close SVG -->
+          <div style="width: 7px; height: 7px; background: #000"></div>
+        </span>
+      </span>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div class="marquiz__bg" id="quizModal">
+      <div class="marquiz__modal">
+        <button id="marquiz__close" onclick="closeQuiz()">&nbsp;</button>
+        <div class="quiz-container">
+          <div class="quiz quiz_standard quiz_right">
+            <!-- Questions Container -->
+            <div class="quiz__questions-container">
+              <div class="quiz__questions">
+                <!-- Question content will be dynamically loaded here -->
+                <div id="questionContent"></div>
+              </div>
+
+              <!-- Navigation -->
+              <div class="quiz__navbar">
+                <div class="quiz-navbar_has-progress quiz-navbar">
+                  <div
+                    class="quiz-navbar__progress quiz-navbar__progress_progress-bar"
+                  >
+                    <div class="progress-bar_dark progress-bar">
+                      <div class="progress-bar-linear_dark progress-bar-linear">
+                        <div class="progress-bar-linear__label">
+                          Готово: <span id="progressPercent">0%</span>
+                        </div>
+                        <div class="progress-bar-linear__field">
+                          <span id="progressBar" style="width: 0%"></span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="quiz-navbar__buttons">
+                    <button
+                      class="button is-link quiz-navbar__button quiz-navbar__button_prev"
+                      onclick="previousQuestion()"
+                      disabled
+                      id="prevBtn"
+                    >
+                      Назад
+                    </button>
+                    <div class="quiz-navbar__next-button-container">
+                      <button
+                        class="button quiz-navbar__button quiz-navbar__button_next"
+                        onclick="nextQuestion()"
+                        disabled
+                        id="nextBtn"
+                      >
+                        Далее
+                      </button>
+                      <span class="quiz-navbar__hint"
+                        >или нажмите <b>Enter</b></span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="quiz__sidebar">
+              <div
+                class="bonuses bonuses_direction_column bonuses_count_2 quiz__bonuses"
+              >
+                <div
+                  class="bonus bonus_type_catalog bonus_locked bonuses__bonus"
+                >
+                  <a
+                    class="bonus__wrapper"
+                    style="
+                      background-image: url('//quiz.marquiz.ru/img/catalog.6bd51304.png');
+                    "
+                  >
+                    <div class="bonus__layer"></div>
+                    <span class="bonus__text"
+                      >КАТАЛОГ СТОЛЕШНИЦ с примерами</span
+                    >
+                  </a>
+                  <div class="bonus__lock-icon">
+                    <!-- Lock SVG -->
+                    <div
+                      style="
+                        width: 16px;
+                        height: 16px;
+                        background: #ccc;
+                        border-radius: 2px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+                <div
+                  class="bonus bonus_type_price bonus_locked bonuses__bonus bonus_indent"
+                >
+                  <a
+                    class="bonus__wrapper"
+                    style="
+                      background-image: url('//quiz.marquiz.ru/img/price.51764833.png');
+                    "
+                  >
+                    <div class="bonus__layer"></div>
+                    <span class="bonus__text">САНТЕХНИКА OMOIKIRI</span>
+                  </a>
+                  <div class="bonus__lock-icon">
+                    <!-- Lock SVG -->
+                    <div
+                      style="
+                        width: 16px;
+                        height: 16px;
+                        background: #ccc;
+                        border-radius: 2px;
+                      "
+                    ></div>
+                  </div>
+                </div>
+              </div>
+              <div class="assistant quiz__assistant quiz__assistant_bottom">
+                <div class="assistant__container assistant__container_bottom">
+                  <div class="assistant__block">
+                    <div class="assistant__topside">
+                      <div class="assistant__avatar">
+                        <img
+                          src="https://cdn.media.marquiz.ru/v1/image/upload/x3wWSUqcn9J2fQuUzwReRQ.jpeg?format=webp&func=face&fit=cover&width=70&height=70&dpr=2"
+                          alt="Assistant image"
+                        />
+                      </div>
+                      <div class="assistant_topside-text">
+                        <div class="assistant__name">Николай</div>
+                        <div class="assistant__title">Ведущий специалист</div>
+                      </div>
+                    </div>
+                    <div class="assistant__text-block">
+                      <div
+                        class="assistant__text-container assistant__text-container_dark-background"
+                      >
+                        <div
+                          class="assistant__text html-content"
+                          id="assistantText"
+                        >
+                          <!-- Assistant text will be dynamically updated -->
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Quiz Data Structure
+      const quizData = {
+        questions: [
+          {
+            id: 1,
+            type: "images",
+            title: "Выберите желаемую форму столешницы",
+            answers: [
+              {
+                id: "6Xqb8mYHxj",
+                text: "Прямая",
+                image:
+                  "https://cdn.media.marquiz.ru/v1/image/upload/tp3eDwS593RtG7p6FFZW7U.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=2",
+              },
+              {
+                id: "4vDS3C7v46",
+                text: "Г-образная",
+                image:
+                  "https://cdn.media.marquiz.ru/v1/image/upload/xnDfzM4SckcLxgKzwUULJ4.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=2",
+              },
+              {
+                id: "QvQu4EX10c",
+                text: "П-образная",
+                image:
+                  "https://cdn.media.marquiz.ru/v1/image/upload/jpPztfCCfSmjXkq7paeA9A.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=2",
+              },
+              {
+                id: "5411FUU588",
+                text: "Параллельная",
+                image:
+                  "https://cdn.media.marquiz.ru/v1/image/upload/vbUhW7n8gDkTExLVcg9crN.png?format=webp&func=auto&fit=cover&width=480&height=303&dpr=2",
+              },
+              { id: "xu8xJXkcgO", text: "Возьму компакт плиту без обработки" },
+              {
+                id: "pqeL534Y8A",
+                text: "Хочу заказать другое изделие из компакт-ламината",
+              },
+            ],
+            assistantText:
+              "<p><strong>ЭКОЛОГИЧЕСКИ ЧИСТЫЕ Столешницы HPL Compact</strong>, состоящие из прессованной крафт бумаги, <strong>отличаются высокой прочностью</strong>, простотой очистки и <strong>долговечностью</strong>, а благодаря плотной структуре и особенностям поверхности они ничего не впитывают, <strong>не оставляют пятен и предотвращают распространение бактерий</strong> 😄</p>",
+          },
+          {
+            id: 2,
+            type: "slider",
+            title:
+              "Укажите размеры столешницы Параллельной кухни в сантиметрах",
+            statement: {
+              text: "<em>нажмите на ползунок для ввода значения</em>",
+              image:
+                "https://cdn.media.marquiz.ru/v1/image/upload/uyTnZ5zyvtJ5c8FU1uSoGQ.png?format=webp&func=auto&fit_l=true&width=1708&dpr=2",
+            },
+            sliders: [
+              {
+                id: "sideA",
+                title: "Длина стороны А / см",
+                min: 80,
+                max: 600,
+                value: 200,
+                step: 10,
+              },
+              {
+                id: "sideB",
+                title: "Длина стороны Б / см",
+                min: 80,
+                max: 600,
+                value: 200,
+                step: 10,
+              },
+            ],
+            assistantText:
+              "<p>Размеры компакт плит</p><p>Длина 205, 305, 366, 410 см</p><p>Шир 65, 92, 130, 185 см</p><p></p><p>Из которых мы изготовим столешницу нужной формы по Вашим размерам на станке с ЧПУ 😄 Точно под Ваше помещение, учитывая неровности стен.</p>",
+          },
+          // You can add more questions here following the same structure
+        ],
+        currentQuestion: 0,
+        answers: {},
+        progress: 0,
+      };
+
+      // Initialize quiz
+      function initQuiz() {
+        quizData.currentQuestion = 0;
+        quizData.answers = {};
+        quizData.progress = 0;
+        updateProgress();
+        renderQuestion();
+        setupKeyboardListeners();
+      }
+
+      // Render current question
+      function renderQuestion() {
+        const question = quizData.questions[quizData.currentQuestion];
+        const questionContent = document.getElementById("questionContent");
+        const assistantText = document.getElementById("assistantText");
+
+        // Update assistant text
+        assistantText.innerHTML = question.assistantText;
+
+        if (question.type === "images") {
+          questionContent.innerHTML = `
+                    <div class="quiz__questions-header">
+                        <div class="title quiz__question-title quiz__question-title_empty">
+                            <span>${question.title}</span>
+                        </div>
+                    </div>
+                    <div class="question-wrapper_images question-wrapper quiz__question">
+                        <div class="question question-wrapper__question">
+                            <div class="answer-images" contained="false">
+                                <div class="answer-images__group_layout-scroll answer-images__group">
+                                    ${question.answers
+                                      .map(
+                                        (answer, index) => `
+                                        <div class="answer-images__answer-container_horizontal answer-images__answer-container" 
+                                             data-element-index="${index}"
+                                             onclick="selectImageAnswer('${
+                                               answer.id
+                                             }')">
+                                            <div class="answer-image_type_horizontal answer-image ${
+                                              quizData.answers[question.id] ===
+                                              answer.id
+                                                ? "selected"
+                                                : ""
+                                            }">
+                                                <div class="answer-image__img-container ${
+                                                  answer.image
+                                                    ? "answer-image__img-container_with-img"
+                                                    : ""
+                                                }">
+                                                    ${
+                                                      answer.image
+                                                        ? `<img src="${answer.image}" class="answer-image__img" alt="Answer image">`
+                                                        : ""
+                                                    }
+                                                </div>
+                                                <div class="answer-image__text">
+                                                    <div class="answer-image__title">${
+                                                      answer.text
+                                                    }</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    `
+                                      )
+                                      .join("")}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+        } else if (question.type === "slider") {
+          questionContent.innerHTML = `
+                    <div class="quiz__questions-header">
+                        <div class="title quiz__question-title quiz__question-title_empty">
+                            <span>${question.title}</span>
+                        </div>
+                    </div>
+                    <div class="question-wrapper_multiple question-wrapper quiz__question">
+                        <div class="question question-wrapper__question question-wrapper__question_statement">
+                            <div class="question__header">
+                                <span class="question__title">Длина сторон А и Б</span>
+                                <span class="question__tags">
+                                    <span class="question-tag question-tag_small question__tag">
+                                        <span class="tag question-tag__tag">
+                                            <span class="question-tag__text">можно пропустить</span>
+                                        </span>
+                                    </span>
+                                </span>
+                            </div>
+                            <div class="answer-statement" contained="true">
+                                <div class="answer-statement__text html-content mb-4">
+                                    <blockquote>
+                                        <p>${question.statement.text}</p>
+                                    </blockquote>
+                                </div>
+                                <div class="answer-statement__image">
+                                    <img src="${
+                                      question.statement.image
+                                    }" alt="Dynamic content">
+                                </div>
+                            </div>
+                        </div>
+                        ${question.sliders
+                          .map(
+                            (slider) => `
+                            <div class="question question-wrapper__question question-wrapper__question_slider">
+                                <div class="question__header">
+                                    <span class="question__title">${slider.title}</span>
+                                    <span class="question__tags"></span>
+                                </div>
+                                <div class="answer-slider answer-slider_contained">
+                                    <div class="slider-value">
+                                        <input type="text" class="slider-input" id="${slider.id}Input" 
+                                               value="${slider.value}" onchange="updateSliderFromInput('${slider.id}', this.value)">
+                                        <span> см</span>
+                                    </div>
+                                    <div class="slider-container">
+                                        <input type="range" class="slider" id="${slider.id}Slider"
+                                               min="${slider.min}" max="${slider.max}" value="${slider.value}" step="${slider.step}"
+                                               oninput="updateSliderValue('${slider.id}', this.value)">
+                                        <div class="slider-labels">
+                                            <span>${slider.min} см</span>
+                                            <span>${slider.max} см</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        `
+                          )
+                          .join("")}
+                    </div>
+                `;
+
+          // Initialize slider values
+          question.sliders.forEach((slider) => {
+            if (
+              quizData.answers[question.id] &&
+              quizData.answers[question.id][slider.id]
+            ) {
+              document.getElementById(`${slider.id}Slider`).value =
+                quizData.answers[question.id][slider.id];
+              document.getElementById(`${slider.id}Input`).value =
+                quizData.answers[question.id][slider.id];
+            }
+          });
+        }
+
+        updateNavigationButtons();
+      }
+
+      // Image answer selection
+      function selectImageAnswer(answerId) {
+        const question = quizData.questions[quizData.currentQuestion];
+        quizData.answers[question.id] = answerId;
+
+        // Update UI
+        document.querySelectorAll(".answer-image").forEach((img) => {
+          img.classList.remove("selected");
+        });
+        event.currentTarget
+          .querySelector(".answer-image")
+          .classList.add("selected");
+
+        updateNavigationButtons();
+      }
+
+      // Slider value update
+      function updateSliderValue(sliderId, value) {
+        const question = quizData.questions[quizData.currentQuestion];
+        if (!quizData.answers[question.id]) {
+          quizData.answers[question.id] = {};
+        }
+        quizData.answers[question.id][sliderId] = parseInt(value);
+
+        document.getElementById(`${sliderId}Input`).value = value;
+        updateNavigationButtons();
+      }
+
+      // Update slider from input
+      function updateSliderFromInput(sliderId, value) {
+        const slider = document.getElementById(`${sliderId}Slider`);
+        const numericValue = Math.max(
+          slider.min,
+          Math.min(slider.max, parseInt(value) || slider.min)
+        );
+        slider.value = numericValue;
+        updateSliderValue(sliderId, numericValue);
+      }
+
+      // Update navigation buttons
+      function updateNavigationButtons() {
+        const question = quizData.questions[quizData.currentQuestion];
+        const hasAnswer = checkIfQuestionAnswered(question);
+        const prevBtn = document.getElementById("prevBtn");
+        const nextBtn = document.getElementById("nextBtn");
+
+        prevBtn.disabled = quizData.currentQuestion === 0;
+        nextBtn.disabled = !hasAnswer;
+
+        // Update next button text for last question
+        if (quizData.currentQuestion === quizData.questions.length - 1) {
+          nextBtn.textContent = "Завершить";
+        } else {
+          nextBtn.textContent = "Далее";
+        }
+      }
+
+      // Check if question is answered
+      function checkIfQuestionAnswered(question) {
+        if (!quizData.answers[question.id]) return false;
+
+        if (question.type === "images") {
+          return !!quizData.answers[question.id];
+        } else if (question.type === "slider") {
+          // For slider questions, they are optional (can be skipped)
+          return true;
+        }
+
+        return false;
+      }
+
+      // Next question
+      function nextQuestion() {
+        if (quizData.currentQuestion < quizData.questions.length - 1) {
+          quizData.currentQuestion++;
+          updateProgress();
+          renderQuestion();
+        } else {
+          // Quiz completed
+          alert("Quiz completed! Answers: " + JSON.stringify(quizData.answers));
+          closeQuiz();
+        }
+      }
+
+      // Previous question
+      function previousQuestion() {
+        if (quizData.currentQuestion > 0) {
+          quizData.currentQuestion--;
+          updateProgress();
+          renderQuestion();
+        }
+      }
+
+      // Update progress
+      function updateProgress() {
+        const progress =
+          ((quizData.currentQuestion + 1) / quizData.questions.length) * 100;
+        quizData.progress = progress;
+
+        document.getElementById("progressBar").style.width = `${progress}%`;
+        document.getElementById("progressPercent").textContent = `${Math.round(
+          progress
+        )}%`;
+      }
+
+      // Keyboard listeners
+      function setupKeyboardListeners() {
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") {
+            const nextBtn = document.getElementById("nextBtn");
+            if (!nextBtn.disabled) {
+              nextQuestion();
+            }
+          } else if (e.key === "ArrowLeft") {
+            const prevBtn = document.getElementById("prevBtn");
+            if (!prevBtn.disabled) {
+              previousQuestion();
+            }
+          } else if (e.key === "ArrowRight") {
+            const nextBtn = document.getElementById("nextBtn");
+            if (!nextBtn.disabled) {
+              nextQuestion();
+            }
+          }
+        });
+      }
+
+      // Open quiz modal
+      function openQuiz() {
+        document.getElementById("quizModal").classList.add("marquiz__bg_open");
+        document.body.style.overflow = "hidden";
+        initQuiz();
+      }
+
+      // Close quiz modal
+      function closeQuiz() {
+        document
+          .getElementById("quizModal")
+          .classList.remove("marquiz__bg_open");
+        document.body.style.overflow = "auto";
+      }
+
+      // Close popup
+      function closePopup() {
+        document.querySelector(".marquiz-pops").style.display = "none";
+      }
+
+      // Auto-show popup after 10 seconds
+      setTimeout(() => {
+        document.querySelector(".marquiz-pops").style.display = "flex";
+      }, 1000);
+
+      // Initialize on load
+      document.addEventListener("DOMContentLoaded", function () {
+        // Add any initialization code here if needed
+      });
+    </script>
+  </body>
+</html>

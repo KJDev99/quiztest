@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html xml:lang="ru" lang="ru" class="">
+  <head>
+    <title>test</title>
+  </head>
+
+  <body>
+    <!-- Marquiz script start -->
+    <script data-skip-moving="true">
+      (function (w, d, s, o) {
+        var j = d.createElement(s);
+        j.async = true;
+        j.src = "//script.marquiz.ru/v2.js";
+        j.onload = function () {
+          if (document.readyState !== "loading") Marquiz.init(o);
+          else
+            document.addEventListener("DOMContentLoaded", function () {
+              Marquiz.init(o);
+            });
+        };
+        d.head.insertBefore(j, d.head.firstElementChild);
+      })(window, document, "script", {
+        host: "//quiz.marquiz.ru",
+        region: "eu",
+        id: "661e8b347ec3420026297e6b",
+        autoOpen: 5,
+        autoOpenFreq: "always",
+        openOnExit: true,
+        disableOnMobile: false,
+      });
+    </script>
+    <!-- Marquiz script end -->
+
+    <script data-skip-moving="true">
+      (function (t, p) {
+        window.Marquiz
+          ? Marquiz.add([t, p])
+          : document.addEventListener("marquizLoaded", function () {
+              Marquiz.add([t, p]);
+            });
+      })("Pop", {
+        id: "661e8b347ec3420026297e6b",
+        title: "Получить расчет",
+        text: "Быстрый расчет стоимости столешницы",
+        delay: 1,
+        textColor: "#000000",
+        bgColor: "#ddad30",
+        svgColor: "#000000",
+        closeColor: "#ffffff",
+        bonusCount: 2,
+        bonusText: "Вам доступны бонусы и скидка",
+        type: "side",
+        position: "position_top-left",
+        rounded: true,
+        shadow: "rgba(221, 173, 48, 0)",
+        blicked: true,
+      });
+    </script>
+  </body>
+</html>
